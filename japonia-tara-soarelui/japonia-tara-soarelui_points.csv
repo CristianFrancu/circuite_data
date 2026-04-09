@@ -1,0 +1,13 @@
+circuit,day,seq,point_id,name_raw,name_std,country,lat,lon,point_type,role_primary,visit_status,is_start,is_end,is_base,confidence,source_rule
+japonia-tara-soarelui,2,1,japonia-tara-soarelui_02_001,Tokyo,Tokyo,JP,35.6762,139.6503,city,overnight,included,1,0,1,high,override
+japonia-tara-soarelui,3,2,japonia-tara-soarelui_03_002,Tokyo,Tokyo,JP,35.6762,139.6503,city,overnight,included,0,0,1,high,override
+japonia-tara-soarelui,4,3,japonia-tara-soarelui_04_003,Tokyo,Tokyo,JP,35.6762,139.6503,city,overnight,included,0,0,1,high,override
+japonia-tara-soarelui,4,4,japonia-tara-soarelui_04_004,Nikko,Nikko,JP,36.7197,139.6983,city,overnight,included,0,0,1,high,override
+japonia-tara-soarelui,5,5,japonia-tara-soarelui_05_005,Tokyo,Tokyo,JP,35.6762,139.6503,city,overnight,included,0,0,1,high,override
+japonia-tara-soarelui,5,6,japonia-tara-soarelui_05_006,Hakone,Hakone,JP,35.2324,139.1069,city,overnight,included,0,0,1,high,override
+japonia-tara-soarelui,6,7,japonia-tara-soarelui_06_007,Kyoto,Kyoto,JP,35.0116,135.7681,city,overnight,included,0,0,1,high,override
+japonia-tara-soarelui,7,8,japonia-tara-soarelui_07_008,Kyoto,Kyoto,JP,35.0116,135.7681,city,overnight,included,0,0,1,high,override
+japonia-tara-soarelui,8,9,japonia-tara-soarelui_08_009,Kyoto,Kyoto,JP,35.0116,135.7681,city,overnight,included,0,0,1,high,override
+japonia-tara-soarelui,8,10,japonia-tara-soarelui_08_010,Nara,Nara,JP,34.6851,135.8048,city,overnight,included,0,0,1,high,override
+japonia-tara-soarelui,9,11,japonia-tara-soarelui_09_011,Osaka,Osaka,JP,34.6937,135.5023,city,overnight,included,0,1,1,high,override
+japonia-tara-soarelui,0,12,japonia-tara-soarelui_origin_0001,Bucuresti,Bucuresti,RO,44.4268,26.1025,origin_city,origin,included,0,0,0,high,external_flights_inject
